@@ -1,0 +1,31 @@
+{
+  "name": "sp-handoff-lambda-e2e",
+  "version": "0.1.0",
+  "description": "End-to-end tests that trigger the sp-handoff-lambda and verify it produced the final PDF.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "tsx scripts/run-tests.ts",
+    "test:vitest": "vitest run",
+    "test:unit": "vitest run --config vitest.unit.config.ts",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "sync:data": "tsx scripts/sync-sample-data.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-lambda": "^3.1185.0",
+    "@aws-sdk/client-s3": "^3.1185.0",
+    "@aws-sdk/credential-providers": "^3.1185.0",
+    "pdf-lib": "^1.17.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.12"
+  }
+}

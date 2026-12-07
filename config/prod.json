@@ -1,0 +1,27 @@
+{
+  "environment": "prod",
+  "aws": {
+    "region": "us-west-2",
+    "profile": "ameripharma-dev"
+  },
+  "trigger": {
+    "mode": "lambda",
+    "timeoutMs": 300000,
+    "lambda": {
+      "functionName": "sp-handoff-lambda-prod"
+    },
+    "http": {
+      "baseUrl": ""
+    }
+  },
+  "request": {
+    "skipFax": true
+  },
+  "result": {
+    "bucket": "sp-handoff-lambda-prod-output",
+    "prefix": "handoff-packets/"
+  },
+  "expect": {
+    "minPages": 1
+  }
+}

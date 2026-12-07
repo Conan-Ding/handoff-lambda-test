@@ -1,0 +1,32 @@
+{
+  "environment": "local",
+  "aws": {
+    "region": "us-west-2"
+  },
+  "trigger": {
+    "mode": "http",
+    "timeoutMs": 300000,
+    "lambda": {
+      "functionName": "unused-in-http-mode"
+    },
+    "http": {
+      "baseUrl": "http://localhost:3000"
+    }
+  },
+  "server": {
+    "cwd": "../sp-handoff-lambda",
+    "command": "npm run dev:server:dev-env",
+    "startupTimeoutMs": 60000
+  },
+  "request": {
+    "skipFax": true
+  },
+  "result": {
+    "localDir": "../sp-handoff-lambda/tmp",
+    "prefix": "handoff-packets/"
+  },
+  "expect": {
+    "minPages": 1,
+    "minAttachmentsVerified": 8
+  }
+}

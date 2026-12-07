@@ -1,0 +1,589 @@
+{
+    "who": 0,
+    "ver": 2,
+    "id": 15580,
+    "email": "cding-2026nov10dev1@ameripharma.us",
+    "disabled": false,
+    "userProfile": {
+        "who": 15953920,
+        "ver": 6,
+        "id": 12837,
+        "accountId": 15580,
+        "lastName": "Ding",
+        "firstName": "Conan",
+        "gender": "F",
+        "genderIdentity": "F",
+        "species": "Human",
+        "dob": "1999-01-01",
+        "communicationPreference": "Email",
+        "communication": {
+            "Communication": [
+                {
+                    "Number": "9727821322",
+                    "Extension": "",
+                    "Qualifier": "CP",
+                    "SupportsSms": null
+                }
+            ]
+        },
+        "eligibilityStatus": "NOT_KNOWN",
+        "safetyCap": true,
+        "brownBag": false,
+        "declinedEmergencyContact": false,
+        "paperless": false,
+        "blisterPack": false,
+        "sendFullMedicationName": false,
+        "monograph": false,
+        "runInsurance": true,
+        "receipt": false,
+        "frozen": false,
+        "deliveryPreference": "SHIP",
+        "signatureRequired": false,
+        "preferredCarrier": null,
+        "frozenReason": null,
+        "frozenDetails": null,
+        "copayNotificationPreference": "NOTIFY_IF_SIGNIFICANT_INCREASE",
+        "visuallyImpaired": false,
+        "fontScaleSize": "",
+        "identifications": [
+            {
+                "id": "321-12-1222",
+                "qualifier": "01",
+                "expiryDate": null
+            }
+        ],
+        "tags": [],
+        "mrn": [
+            "MB0015580"
+        ],
+        "mrnArray": [
+            "MB0015580"
+        ],
+        "tagsArray": []
+    },
+    "userOnboarding": {
+        "who": 0,
+        "ver": 183,
+        "id": 12388,
+        "accountId": 15580,
+        "details": {
+            "dob": "",
+            "mid": "",
+            "feet": "5",
+            "email": "",
+            "gclid": "",
+            "terms": 1,
+            "inches": "5",
+            "pounds": "140",
+            "flowData": {
+                "currentNodeId": "onboarding.financialOverview.foSsn",
+                "previousNodeId": "onboarding.financialOverview.foIncomeSource",
+                "startEditPoint": "",
+                "allowedSections": [
+                    "personalInformation",
+                    "medicalDetails",
+                    "financialOverview",
+                    "review"
+                ],
+                "completedSections": [
+                    "personalInformation",
+                    "medicalDetails",
+                    "financialOverview"
+                ]
+            },
+            "lastName": "Ding",
+            "password": "",
+            "pregnant": 1,
+            "utm_term": "",
+            "allergies": [
+                {
+                    "label": "Tylenol PM",
+                    "value": 62559,
+                    "allergyType": "Medication_Name_ID",
+                    "allergenFdbId": 62559,
+                    "allergenDescription": "Tylenol PM"
+                },
+                {
+                    "label": "Vit C(ascorb.calcium)(mv-mins)",
+                    "value": 354057,
+                    "allergyType": "Medication_Name_ID",
+                    "allergenFdbId": 354057,
+                    "allergenDescription": "Vit C(ascorb.calcium)(mv-mins)"
+                }
+            ],
+            "diagnoses": [
+                {
+                    "code": "A80.0",
+                    "label": "Acute paralytic poliomyelitis, vaccine-associated",
+                    "value": "A80.0",
+                    "qualifierType": "ABF",
+                    "shortDescription": "Acute paralytic poliomyelitis, vaccine-associated"
+                }
+            ],
+            "firstName": "Conan",
+            "conditions": [
+                {
+                    "code": "Q96.2",
+                    "label": "Karyotype 46, X w abnormal sex chromosome, except iso (Xq)",
+                    "value": "Q96.2",
+                    "qualifierType": "ABF",
+                    "shortDescription": "Karyotype 46, X w abnormal sex chromosome, except iso (Xq)"
+                },
+                {
+                    "code": "R99",
+                    "label": "Ill-defined and unknown cause of mortality",
+                    "value": "R99",
+                    "qualifierType": "ABF",
+                    "shortDescription": "Ill-defined and unknown cause of mortality"
+                }
+            ],
+            "utm_medium": "",
+            "utm_source": "",
+            "medications": [
+                {
+                    "id": 185398,
+                    "otc": false,
+                    "name": "Lupron Depot-Ped 11.25 mg intramuscular kit",
+                    "index": 0,
+                    "medid": 185398,
+                    "isOral": false,
+                    "deaClass": "C38046",
+                    "infusion": {
+                        "phone": "912-323-2111",
+                        "status": "confirmed",
+                        "address": {
+                            "id": "6ef9797e-1e69-48ae-a8e0-10609bbb4751",
+                            "zip": "92618",
+                            "city": "Irvine",
+                            "unit": "",
+                            "state": "CA",
+                            "verified": false,
+                            "coordinates": {
+                                "lat": 33.660634,
+                                "lng": -117.7723046
+                            },
+                            "fullAddress": "16200 Sand Canyon Avenue, Irvine, CA 92618",
+                            "addressLine1": "",
+                            "addressLine2": "16200 Sand Canyon Avenue"
+                        },
+                        "locationType": "hospital"
+                    },
+                    "provider": {
+                        "dea": "AR5021895",
+                        "fax": "7245379198",
+                        "npi": 1063408706,
+                        "spi": 6306661466001,
+                        "ver": 0,
+                        "who": 0,
+                        "email": "pachall@verizon.net",
+                        "faxSms": false,
+                        "address": {
+                            "zip": "10001",
+                            "city": "New York",
+                            "state": "NY",
+                            "countryCode": "US",
+                            "addressLine1": "123 Main Street",
+                            "addressLine2": ""
+                        },
+                        "display": "OSCAR REYNA, 123 Main Street, New York, NY, 10001",
+                        "qfAdded": false,
+                        "lastName": "REYNA",
+                        "latitude": 0,
+                        "firstName": "OSCAR",
+                        "longitude": 0,
+                        "editStatus": "CONFIRMED",
+                        "prefixName": "",
+                        "phoneNumber": "2015551212",
+                        "serviceLevel": [
+                            "New",
+                            "Refill",
+                            "Change",
+                            "Cancel"
+                        ],
+                        "primaryPhoneSms": false
+                    },
+                    "attributes": {
+                        "gcn": "047665",
+                        "uom": "mg",
+                        "hic3": "P1P",
+                        "medid": 185398,
+                        "route": "intramuscular",
+                        "doseForm": "kit",
+                        "hic3Desc": "LHRH(GNRH)AGNST PIT.SUP-CENTRAL PRECOCIOUS PUBERTY",
+                        "strength": "11.25",
+                        "ingredientName": "leuprolide acetate",
+                        "genderIndicator": "Neutral"
+                    },
+                    "nioshGroup": "2",
+                    "dispensable": true,
+                    "potencyCode": "C48504",
+                    "tallmanName": "Lupron Depot-Ped 11.25 mg intramuscular kit",
+                    "genericMedid": 215848,
+                    "prescribable": {
+                        "id": "185398",
+                        "otc": false,
+                        "name": "Lupron Depot-Ped 11.25 mg intramuscular kit",
+                        "medid": 185398,
+                        "deaClass": "C38046",
+                        "dispensable": true,
+                        "potencyCode": "C48504",
+                        "genericMedid": 215848,
+                        "therapeuticClass": "4511"
+                    },
+                    "hasLastIntake": false,
+                    "stateDeaCodes": [],
+                    "infusionOptions": [
+                        "doctorOffice",
+                        "infusionCenter",
+                        "hospital"
+                    ],
+                    "hasLastTreatment": true,
+                    "hasNextTreatment": true,
+                    "therapeuticClass": "4511",
+                    "lastTreatmentDate": "2026-01-01",
+                    "nextTreatmentDate": "2026-11-01",
+                    "infusionPreferences": {
+                        "hospital": "least",
+                        "doctorOffice": "high",
+                        "infusionCenter": "medium"
+                    }
+                },
+                {
+                    "id": 560795,
+                    "otc": false,
+                    "name": "Hizentra 1 gram/5 mL (20 %) subcutaneous solution",
+                    "index": 1,
+                    "medid": 560795,
+                    "isOral": false,
+                    "deaClass": "C38046",
+                    "infusion": null,
+                    "provider": {
+                        "dea": "AR5021895",
+                        "fax": "7245379198",
+                        "npi": 1063408706,
+                        "spi": 6306661466001,
+                        "ver": 0,
+                        "who": 0,
+                        "email": "pachall@verizon.net",
+                        "faxSms": false,
+                        "address": {
+                            "zip": "10001",
+                            "city": "New York",
+                            "state": "NY",
+                            "countryCode": "US",
+                            "addressLine1": "123 Main Street",
+                            "addressLine2": ""
+                        },
+                        "display": "OSCAR REYNA, 123 Main Street, New York, NY, 10001",
+                        "qfAdded": false,
+                        "lastName": "REYNA",
+                        "latitude": 0,
+                        "firstName": "OSCAR",
+                        "longitude": 0,
+                        "editStatus": "CONFIRMED",
+                        "prefixName": "",
+                        "phoneNumber": "2015551212",
+                        "serviceLevel": [
+                            "New",
+                            "Refill",
+                            "Change",
+                            "Cancel"
+                        ],
+                        "primaryPhoneSms": false
+                    },
+                    "attributes": {
+                        "gcn": "066165",
+                        "uom": "(20 %)",
+                        "hic3": "W7K",
+                        "medid": 560795,
+                        "route": "subcutaneous",
+                        "doseForm": "solution",
+                        "hic3Desc": "ANTISERA",
+                        "strength": "1 gram/5 mL",
+                        "ingredientName": "immune globulin,gamma (IgG)/proline/IgA 0 to 50 mcg/mL",
+                        "genderIndicator": "Neutral"
+                    },
+                    "dispensable": true,
+                    "potencyCode": "C28254",
+                    "genericMedid": 560788,
+                    "prescribable": {
+                        "id": "560795",
+                        "otc": false,
+                        "name": "Hizentra 1 gram/5 mL (20 %) subcutaneous solution",
+                        "medid": 560795,
+                        "deaClass": "C38046",
+                        "dispensable": true,
+                        "potencyCode": "C28254",
+                        "genericMedid": 560788,
+                        "therapeuticClass": "6292"
+                    },
+                    "hasLastIntake": false,
+                    "stateDeaCodes": [],
+                    "infusionOptions": [
+                        "home",
+                        "doctorOffice",
+                        "infusionCenter",
+                        "hospital"
+                    ],
+                    "hasLastTreatment": false,
+                    "hasNextTreatment": true,
+                    "therapeuticClass": "6292",
+                    "lastTreatmentDate": null,
+                    "nextTreatmentDate": "2026-11-01",
+                    "infusionPreferences": {
+                        "home": "high",
+                        "hospital": "least",
+                        "doctorOffice": "medium",
+                        "infusionCenter": "medium"
+                    }
+                },
+                {
+                    "id": 595516,
+                    "otc": false,
+                    "name": "Erleada 60 mg tablet",
+                    "index": 2,
+                    "medid": 595516,
+                    "isOral": true,
+                    "deaClass": "C38046",
+                    "provider": {
+                        "dea": "AR5021895",
+                        "fax": "7245379198",
+                        "npi": 1063408706,
+                        "spi": 6306661466001,
+                        "ver": 0,
+                        "who": 0,
+                        "email": "pachall@verizon.net",
+                        "faxSms": false,
+                        "address": {
+                            "zip": "10001",
+                            "city": "New York",
+                            "state": "NY",
+                            "countryCode": "US",
+                            "addressLine1": "123 Main Street",
+                            "addressLine2": ""
+                        },
+                        "display": "OSCAR REYNA, 123 Main Street, New York, NY, 10001",
+                        "qfAdded": false,
+                        "lastName": "REYNA",
+                        "latitude": 0,
+                        "firstName": "OSCAR",
+                        "longitude": 0,
+                        "editStatus": "CONFIRMED",
+                        "prefixName": "",
+                        "phoneNumber": "2015551212",
+                        "serviceLevel": [
+                            "New",
+                            "Refill",
+                            "Change",
+                            "Cancel"
+                        ],
+                        "primaryPhoneSms": false
+                    },
+                    "attributes": {
+                        "gcn": "078163",
+                        "uom": "mg",
+                        "hic3": "V1J",
+                        "medid": 595516,
+                        "route": "oral",
+                        "doseForm": "tablet",
+                        "hic3Desc": "ANTINEOPLASTIC - ANTIANDROGENIC AGENTS",
+                        "strength": "60",
+                        "ingredientName": "apalutamide",
+                        "genderIndicator": "Male"
+                    },
+                    "dispensable": true,
+                    "potencyCode": "C48542",
+                    "genericMedid": 595509,
+                    "prescribable": {
+                        "id": "595516",
+                        "otc": false,
+                        "name": "Erleada 60 mg tablet",
+                        "medid": 595516,
+                        "deaClass": "C38046",
+                        "dispensable": true,
+                        "potencyCode": "C48542",
+                        "genericMedid": 595509,
+                        "therapeuticClass": "104"
+                    },
+                    "hasLastIntake": true,
+                    "stateDeaCodes": [],
+                    "lastIntakeDate": "2026-03-01",
+                    "infusionOptions": [],
+                    "hasLastTreatment": false,
+                    "hasNextTreatment": false,
+                    "therapeuticClass": "104",
+                    "infusionPreferences": {
+                        "hospital": "least",
+                        "doctorOffice": "high",
+                        "infusionCenter": "medium"
+                    }
+                }
+            ],
+            "phoneNumber": "972-782-1322",
+            "serviceType": [
+                "copay_assistance"
+            ],
+            "utm_content": "",
+            "utm_keyword": "",
+            "hasAllergies": 1,
+            "hasDiagnoses": true,
+            "registerFrom": "new",
+            "utm_campaign": "",
+            "caregiverName": "",
+            "hasConditions": 1,
+            "caregiverPhone": "",
+            "initiationDone": true,
+            "utm_campaignid": "",
+            "financialOverview": {
+                "ssn": "321-12-1222",
+                "totalIncome": "12,322",
+                "householdSize": 1,
+                "taxProofFiles": [
+                    {
+                        "id": 8625,
+                        "name": "Screenshot 2026-11-05 at 2.00.06 PM.png",
+                        "path": "financial/tax/4dfd878a-b68c-4108-8726-7e096f1852cd.png",
+                        "size": 77805
+                    }
+                ],
+                "isFillingTaxes": false,
+                "assistanceLetter": "very detail helps us to better tailor our assistance to your needs. Please rest assured, your information will be handled with the utmost confidentiality and sensitivity. Your courage",
+                "hasDeclaredStatus": true,
+                "verificationFiles": {
+                    "1": [
+                        {
+                            "id": 8640,
+                            "name": "sewing-threads.jpg",
+                            "path": "financial/income/8e877d89-2b37-49ef-928f-4604cdb6525e.jpg",
+                            "size": 1642343
+                        }
+                    ],
+                    "2": [
+                        {
+                            "id": 8638,
+                            "name": "analytics-events-08.21.2026.pdf",
+                            "path": "financial/income/06fa3d9a-aff7-4c0c-ad00-5275a63c4f1a.pdf",
+                            "size": 871042
+                        }
+                    ],
+                    "3": [
+                        {
+                            "id": 8639,
+                            "name": "jira_figma_agent_pipeline.png",
+                            "path": "financial/income/803befa4-b58b-4729-8204-10f61fe1f66e.png",
+                            "size": 431868
+                        }
+                    ],
+                    "4": [
+                        {
+                            "id": 8642,
+                            "name": "Annual Performance Evaluation.pdf",
+                            "path": "financial/income/6d3e1cae-0a38-4afd-b382-b2056f6892b0.pdf",
+                            "size": 972198
+                        }
+                    ]
+                },
+                "taxIdentificationFiles": [
+                    {
+                        "id": 8626,
+                        "name": "Screenshot 2026-11-05 at 2.00.06 PM.png",
+                        "path": "identification/bdd833f1-14dc-49bf-8153-da55546635f0.png",
+                        "size": 77805
+                    }
+                ]
+            },
+            "initialServiceTypes": [
+                "copay_assistance"
+            ],
+            "relationshipToPatient": "I am the patient",
+            "hasProofOfRelationship": true
+        }
+    },
+    "addresses": [
+        {
+            "who": 15953920,
+            "ver": 1,
+            "id": 11512,
+            "accountId": 15580,
+            "locationId": 2,
+            "label": "Default",
+            "fullAddress": "113 Waterworks Way, Irvine, CA 92618",
+            "addressLine1": "113 Waterworks Way",
+            "addressLine2": "",
+            "unit": "",
+            "city": "Irvine",
+            "state": "CA",
+            "zip": "92618",
+            "coordinates": {
+                "lat": 0.0,
+                "lng": 0.0
+            },
+            "deliveryCoordinates": null,
+            "deliveryInstructions": null,
+            "preferred": false,
+            "serviceable": true,
+            "verified": true,
+            "deleted": false,
+            "editable": true,
+            "deliveryOptions": null,
+            "serviceExtended": false,
+            "photos": [],
+            "poBox": false
+        }
+    ],
+    "insuranceUploads": [
+        {
+            "who": 15953920,
+            "ver": 1,
+            "id": 1342,
+            "accountId": 15580,
+            "locationId": 2,
+            "front": {
+                "id": 8624,
+                "path": "insurance/11ee48e3-530f-408b-be87-199f5c5b4a21.png",
+                "contentType": "image/png",
+                "documentTypeId": 2,
+                "base64Content": null,
+                "documentType": null
+            },
+            "back": {
+                "id": 8623,
+                "path": "insurance/723ceb8c-291e-4520-8256-64c9fceb84cf.png",
+                "contentType": "image/png",
+                "documentTypeId": 3,
+                "base64Content": null,
+                "documentType": null
+            },
+            "state": "UNPROCESSED",
+            "createdTs": "2026-11-10T17:19:10.808932",
+            "user": null,
+            "extractedDetails": {
+                "backInsuranceDetails": {
+                    "bin": {
+                        "confidence": 91.0,
+                        "resultText": "Specialty Care Kanban board"
+                    }
+                },
+                "frontInsuranceDetails": {}
+            },
+            "addedInsurance": null
+        }
+    ],
+    "insurances": [],
+    "linkedUsers": [],
+    "transferPrescriptions": [],
+    "prescriptions": [],
+    "creditCards": [],
+    "userFacilities": [],
+    "verifiedContacts": {
+        "emails": [],
+        "phones": [
+            "9727821322"
+        ]
+    },
+    "customerDocuments": [],
+    "customerPackets": [],
+    "verified": true,
+    "priorityScore": 0,
+    "contacts": []
+}

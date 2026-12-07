@@ -1,0 +1,7 @@
+node_modules/
+# Downloaded PDFs and run reports from each test run, kept for review.
+.results/
+# Per-run log files (kept for review).
+.logs/
+.env
+.DS_Store
